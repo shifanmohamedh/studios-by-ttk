@@ -1,0 +1,41 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:site_name" content="Studios by TTK">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{site_url}}assets/og.jpg">
+<meta property="og:url" content="{{canonical}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* Camera-shutter intro: once per visit, skipped for reduced motion */
+try{if(!sessionStorage.getItem("ttk-shutter")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("shutter-on");sessionStorage.setItem("ttk-shutter","1")}}catch(e){}
+</script>
+<style>
+.shutter{display:none}
+.shutter-on .shutter{display:block;position:fixed;inset:0;z-index:999;pointer-events:none;overflow:hidden}
+.shutter__blade{position:absolute;left:0;right:0;height:50.5%;background:#100e0b;will-change:transform}
+.shutter__blade--top{top:0;animation:sh-top .55s cubic-bezier(.75,0,.2,1) .62s forwards}
+.shutter__blade--bot{bottom:0;animation:sh-bot .55s cubic-bezier(.75,0,.2,1) .62s forwards}
+.shutter__frame{position:absolute;left:50%;top:50%;width:min(56vw,340px);aspect-ratio:3/2;transform:translate(-50%,-50%);animation:sh-frame .62s ease-out forwards}
+.shutter__frame i{position:absolute;width:18px;height:18px;border:1.5px solid #c9a467}
+.shutter__frame i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+.shutter__frame i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+.shutter__frame i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+.shutter__frame i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.shutter__frame img{position:absolute;left:50%;top:50%;width:72%;height:auto;transform:translate(-50%,-50%)}
+.shutter__flash{position:absolute;inset:0;background:#fff;opacity:0;animation:sh-flash .5s ease-out .6s forwards}
+@keyframes sh-frame{0%{opacity:0;transform:translate(-50%,-50%) scale(1.12)}45%{opacity:1;transform:translate(-50%,-50%) scale(1)}85%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(.97)}}
+@keyframes sh-flash{0%{opacity:0}12%{opacity:.85}100%{opacity:0}}
+@keyframes sh-top{to{transform:translateY(-101%)}}
+@keyframes sh-bot{to{transform:translateY(101%)}}
+</style>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.min.css">
+<script defer src="assets/js/site.min.js"></script>

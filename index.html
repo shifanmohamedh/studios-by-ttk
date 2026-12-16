@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0c0a">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:site_name" content="Studios by TTK">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shifanmohamedh.github.io/studios-by-ttk/assets/og.jpg">
+<meta property="og:url" content="https://shifanmohamedh.github.io/studios-by-ttk/">
+<link rel="canonical" href="https://shifanmohamedh.github.io/studios-by-ttk/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* Camera-shutter intro: once per visit, skipped for reduced motion */
+try{if(!sessionStorage.getItem("ttk-shutter")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("shutter-on");sessionStorage.setItem("ttk-shutter","1")}}catch(e){}
+</script>
+<style>
+.shutter{display:none}
+.shutter-on .shutter{display:block;position:fixed;inset:0;z-index:999;pointer-events:none;overflow:hidden}
+.shutter__blade{position:absolute;left:0;right:0;height:50.5%;background:#100e0b;will-change:transform}
+.shutter__blade--top{top:0;animation:sh-top .55s cubic-bezier(.75,0,.2,1) .62s forwards}
+.shutter__blade--bot{bottom:0;animation:sh-bot .55s cubic-bezier(.75,0,.2,1) .62s forwards}
+.shutter__frame{position:absolute;left:50%;top:50%;width:min(56vw,340px);aspect-ratio:3/2;transform:translate(-50%,-50%);animation:sh-frame .62s ease-out forwards}
+.shutter__frame i{position:absolute;width:18px;height:18px;border:1.5px solid #c9a467}
+.shutter__frame i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+.shutter__frame i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+.shutter__frame i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+.shutter__frame i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.shutter__frame img{position:absolute;left:50%;top:50%;width:72%;height:auto;transform:translate(-50%,-50%)}
+.shutter__flash{position:absolute;inset:0;background:#fff;opacity:0;animation:sh-flash .5s ease-out .6s forwards}
+@keyframes sh-frame{0%{opacity:0;transform:translate(-50%,-50%) scale(1.12)}45%{opacity:1;transform:translate(-50%,-50%) scale(1)}85%{opacity:1}100%{opacity:0;transform:translate(-50%,-50%) scale(.97)}}
+@keyframes sh-flash{0%{opacity:0}12%{opacity:.85}100%{opacity:0}}
+@keyframes sh-top{to{transform:translateY(-101%)}}
+@keyframes sh-bot{to{transform:translateY(101%)}}
+</style>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.min.css">
+<script defer src="assets/js/site.min.js"></script>
+
+<link rel="preload" as="image" type="image/webp" media="(max-width: 760px)" imagesrcset="assets/img/p10-port-m.webp 562w" imagesizes="100vw" fetchpriority="high">
+<title>Studios by TTK — Wedding Photography &amp; Films, Chennai</title>
+<meta name="description" content="Wedding, engagement, baby shower and birthday photography and films in Chennai. Studios by TTK, from the house of The Triple Knots, behind the lens since 2019.">
+<meta property="og:title" content="Studios by TTK — Wedding Photography & Films, Chennai">
+<meta property="og:description" content="Weddings, engagements, baby showers and birthdays, photographed and filmed across Chennai and South India.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Studios by TTK",
+  "description": "Wedding and family photography and films in Chennai.",
+  "telephone": "+91-63851-57602",
+  "image": "assets/og.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6/3, V.G.P Shanti Nagar, Pallikaranai",
+    "addressLocality": "Chennai",
+    "postalCode": "600100",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "sameAs": ["https://www.instagram.com/studios_by_ttk/"],
+  "areaServed": ["Chennai", "Tamil Nadu", "Puducherry", "Bengaluru"]
+}
+</script>
+</head>
+<body class="is-home">
+<div class="shutter" aria-hidden="true">
+  <div class="shutter__blade shutter__blade--top"></div>
+  <div class="shutter__blade shutter__blade--bot"></div>
+  <div class="shutter__frame"><i></i><i></i><i></i><i></i><img src="assets/logo.webp" alt=""></div>
+  <div class="shutter__flash"></div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand brand--logo" href="index.html">
+      <img src="assets/logo.webp" width="472" height="200" alt="Studios by TTK, home" fetchpriority="high">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle__text">Menu</span><span class="menu-toggle__bars" aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="work.html">Work</a>
+      <a href="index.html#films">Films</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#about">About</a>
+      <a class="btn" href="contact.html">Check your date</a>
+      <div class="nav__meta">
+        <a href="tel:+916385157602">+91 63851 57602</a><br>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener">Instagram</a> &middot;
+        <a href="https://wa.me/916385157602" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__slides" aria-hidden="true">
+      <figure class="hero__slide is-active" data-caption="Chennai, September 2025"><picture><source media="(max-width: 760px)" srcset="assets/img/p10-port-m.webp 562w" sizes="100vw" style="--f:50% 27%"><img src="assets/img/p10-m.webp" srcset="assets/img/p10-s.webp 480w, assets/img/p10-m.webp 800w, assets/img/p10-l.webp 1439w" sizes="100vw" style="--f:71% 27%" width="800" height="600" alt="Brahmin bride lit by a single beam of light" fetchpriority="high" decoding="async"></picture></figure>
+      <figure class="hero__slide" data-caption="Anna Nagar, April 2026"><picture><source media="(max-width: 760px)" data-srcset="assets/img/p19-port-m.webp 600w, assets/img/p19-port-l.webp 878w" sizes="100vw" style="--f:50% 18%"><img data-src="assets/img/p19-m.webp" data-srcset="assets/img/p19-s.webp 480w, assets/img/p19-m.webp 800w, assets/img/p19-l.webp 1350w" sizes="100vw" style="--f:51% 18%" width="800" height="1000" alt="Couple in floral garlands, the bride leaning on the groom" decoding="async"></picture></figure>
+      <figure class="hero__slide" data-wide-only data-caption="Chennai, September 2025"><picture><img data-src="assets/img/p15-m.webp" data-srcset="assets/img/p15-s.webp 480w, assets/img/p15-m.webp 800w, assets/img/p15-l.webp 1440w" sizes="100vw" style="--f:54% 24%" width="800" height="600" alt="Groom embracing the bride at a wooden door" decoding="async"></picture></figure>
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="wrap hero__inner">
+      <span class="label">Wedding photography &amp; films<span class="opt"> &middot; Chennai</span></span>
+      <h1>Your wedding,<br>the way it <em>felt.</em></h1>
+      <p class="hero__lede">We photograph and film weddings, engagements, baby showers and birthdays across Chennai and South India. One team covers the photographs and the film.</p>
+      <div class="hero__actions">
+        <a class="btn" href="contact.html">Check your date</a>
+        <a class="link" href="work.html">See the work <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <a class="hero__rating" href="https://maps.app.goo.gl/H2Lb7gcmgQ5UPoPq8" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 4.9 on Google &middot; 43 reviews</a>
+    </div>
+    <div class="wrap hero__foot">
+      <span class="hero__ctrl"><button class="hero__pause" type="button" aria-pressed="false" aria-label="Pause slideshow"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="i-pause" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="i-play" d="M3 1.5l7 4.5-7 4.5z"/></svg></button><span class="hero__count" aria-hidden="true"><b>01</b> / <span class="hero__total">03</span></span></span>
+      <span class="hero__where" aria-hidden="true">Chennai, September 2025</span>
+      <span class="hero__scroll" aria-hidden="true">Scroll</span>
+    </div>
+  </section>
+
+  <p class="sr-only">We cover weddings, engagements, receptions, baby showers, birthdays, bridal portraits and pre-wedding films.</p>
+  <div class="marquee">
+    <div class="marquee__track" aria-hidden="true">
+      <span>Weddings</span><span>Engagements</span><span>Receptions</span><span>Baby showers</span><span>Birthdays</span><span>Bridal portraits</span><span>Pre-wedding films</span>
+      <span>Weddings</span><span>Engagements</span><span>Receptions</span><span>Baby showers</span><span>Birthdays</span><span>Bridal portraits</span><span>Pre-wedding films</span>
+    </div>
+  </div>
+
+  <section class="facts" aria-label="About us in brief">
+    <div class="wrap facts__grid">
+      <div><strong>Since 2019</strong>Photographing families in and around Chennai</div>
+      <div><strong>Photo <em>&amp;</em> film</strong>One team for both, so nothing gets missed</div>
+      <div><strong>Pallikaranai</strong>Our studio in south Chennai. Visits by appointment</div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <h2 id="stories-title">Recent <em>stories</em></h2>
+        </div>
+        <p>A few of the families who trusted us this year. Each one is a full day. These are just a few frames from it.</p>
+      </div>
+
+      <div class="stories">
+        <article class="story reveal">
+          <div class="story__body">
+            <div class="story__meta">
+              <span class="story__place">Perumbakkam, Chennai &middot; April 2026</span>
+              <h3>A nikah, and a very full house</h3>
+              <p>Gold zari, a navy suit and a lot of family. We kept the portraits simple and let the jewellery and the light do the work.</p>
+            </div>
+            <div class="story__images">
+              <figure><a href="assets/img/p01-l.webp" data-lightbox="s1" data-caption="Perumbakkam, April 2026"><img src="assets/img/p01-m.webp" srcset="assets/img/p01-s.webp 480w, assets/img/p01-m.webp 800w, assets/img/p01-l.webp 896w" sizes="(max-width: 900px) 56vw, 34vw" style="--f:40% 27%" width="800" height="1205" alt="Bride covering one eye with a hennaed hand" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p05-l.webp" data-lightbox="s1" data-caption="Perumbakkam, April 2026"><img src="assets/img/p05-m.webp" srcset="assets/img/p05-s.webp 480w, assets/img/p05-m.webp 800w, assets/img/p05-l.webp 1012w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:54% 23%" width="800" height="775" alt="Nikah portrait, groom in a navy suit beside the bride in a gold saree and veil" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p08-l.webp" data-lightbox="s1" data-caption="Perumbakkam, April 2026"><img src="assets/img/p08-m.webp" srcset="assets/img/p08-s.webp 480w, assets/img/p08-m.webp 800w, assets/img/p08-l.webp 898w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:60% 13%" width="800" height="1203" alt="Bride reflected in a mirror, palms joined" loading="lazy" decoding="async"></a></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="story story--flip reveal">
+          <div class="story__body">
+            <div class="story__meta">
+              <span class="story__place">ECR beach &middot; April 2026</span>
+              <h3>Sea wind, before the wedding</h3>
+              <p>A pre-wedding walk on the East Coast Road. Wind off the sea, the last of the afternoon light, and two people who soon forgot the camera was there.</p>
+            </div>
+            <div class="story__images">
+              <figure><a href="assets/img/p03-l.webp" data-lightbox="s2" data-caption="ECR, April 2026"><img src="assets/img/p03-m.webp" srcset="assets/img/p03-s.webp 480w, assets/img/p03-m.webp 800w, assets/img/p03-l.webp 1350w" sizes="(max-width: 900px) 56vw, 34vw" style="--f:43% 49%" width="800" height="1000" alt="Couple walking along the sand at ECR under a blue sky" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p04-l.webp" data-lightbox="s2" data-caption="ECR, April 2026"><img src="assets/img/p04-m.webp" srcset="assets/img/p04-s.webp 480w, assets/img/p04-m.webp 800w, assets/img/p04-l.webp 1350w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:63% 34%" width="800" height="1000" alt="Couple in white standing on the beach" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p13-l.webp" data-lightbox="s2" data-caption="ECR, April 2026"><img src="assets/img/p13-m.webp" srcset="assets/img/p13-s.webp 480w, assets/img/p13-m.webp 800w, assets/img/p13-l.webp 1350w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:31% 35%" width="800" height="999" alt="Couple sitting forehead to forehead by the sea" loading="lazy" decoding="async"></a></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="story reveal">
+          <div class="story__body">
+            <div class="story__meta">
+              <span class="story__place">Anna Nagar, Chennai &middot; April 2026</span>
+              <h3>Veshti, silk and an old wooden door</h3>
+              <p>A traditional Tamil wedding. Between the rituals there were a few quiet minutes, and we used every one of them.</p>
+            </div>
+            <div class="story__images">
+              <figure><a href="assets/img/p17-l.webp" data-lightbox="s3" data-caption="Anna Nagar, April 2026"><img src="assets/img/p17-m.webp" srcset="assets/img/p17-s.webp 480w, assets/img/p17-m.webp 800w, assets/img/p17-l.webp 1350w" sizes="(max-width: 900px) 56vw, 34vw" style="--f:41% 24%" width="800" height="800" alt="Groom holding the bride close against a red wooden door" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p12-l.webp" data-lightbox="s3" data-caption="Anna Nagar, April 2026"><img src="assets/img/p12-m.webp" srcset="assets/img/p12-s.webp 480w, assets/img/p12-m.webp 800w, assets/img/p12-l.webp 1350w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:50% 24%" width="800" height="1000" alt="Couple under an arched alcove lit in warm orange" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p16-l.webp" data-lightbox="s3" data-caption="Anna Nagar, April 2026"><img src="assets/img/p16-m.webp" srcset="assets/img/p16-s.webp 480w, assets/img/p16-m.webp 800w, assets/img/p16-l.webp 1350w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:47% 34%" width="800" height="1000" alt="Groom kneeling to adjust the bride&#x27;s saree" loading="lazy" decoding="async"></a></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="story story--flip reveal">
+          <div class="story__body">
+            <div class="story__meta">
+              <span class="story__place">Chennai &middot; September 2025</span>
+              <h3>A Brahmin wedding, mantras and morning light</h3>
+              <p>Simple, sacred and close. We worked with the available light and stayed out of the priest's way.</p>
+            </div>
+            <div class="story__images">
+              <figure><a href="assets/img/p20-l.webp" data-lightbox="s4" data-caption="Chennai, September 2025"><img src="assets/img/p20-m.webp" srcset="assets/img/p20-s.webp 480w, assets/img/p20-m.webp 800w, assets/img/p20-l.webp 1441w" sizes="(max-width: 900px) 56vw, 34vw" style="--f:46% 41%" width="800" height="600" alt="Bride touching her hair in soft side light" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p11-l.webp" data-lightbox="s4" data-caption="Chennai, September 2025"><img src="assets/img/p11-m.webp" srcset="assets/img/p11-s.webp 480w, assets/img/p11-m.webp 800w, assets/img/p11-l.webp 1441w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:60% 15%" width="800" height="600" alt="Couple holding hands during a ritual, faces close together" loading="lazy" decoding="async"></a></figure>
+              <figure><a href="assets/img/p27-l.webp" data-lightbox="s4" data-caption="Chennai, September 2025"><img src="assets/img/p27-m.webp" srcset="assets/img/p27-s.webp 480w, assets/img/p27-m.webp 800w, assets/img/p27-l.webp 1440w" sizes="(max-width: 900px) 40vw, 24vw" style="--f:70% 16%" width="800" height="600" alt="Groom kissing the bride&#x27;s cheek" loading="lazy" decoding="async"></a></figure>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stories__more">
+        <a class="btn btn--ghost" href="work.html">View the full portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Film -->
+  <section class="film" id="films" aria-labelledby="film-title">
+    <div class="wrap">
+      <div class="film__grid">
+        <div class="reveal">
+          <span class="label">Films</span>
+          <h2 id="film-title">Some days need <em>sound.</em></h2>
+          <p>Every film is cut from the real day. The vows, the noise, the people. Our films live on Instagram, so you can watch them full-length with sound.</p>
+          <a class="link film__all" href="https://www.instagram.com/studios_by_ttk/reels/" target="_blank" rel="noopener">All films on Instagram <span aria-hidden="true">&nearr;</span></a>
+        </div>
+        <a class="film-card reveal" href="https://www.instagram.com/reel/DZcH2JDhf5x/" target="_blank" rel="noopener" aria-label="Watch the engagement highlights film from Hosur on Instagram (opens in a new tab)">
+          <span class="film-card__media">
+            <img src="assets/img/film-poster-m.webp" srcset="assets/img/film-poster-s.webp 480w, assets/img/film-poster-m.webp 720w" sizes="(max-width: 900px) 100vw, 60vw" style="--f:0% 50%" width="720" height="338" alt="Hands exchanging engagement rings, a still from the film" loading="lazy" decoding="async">
+            <span class="film-card__play" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z"/></svg></span>
+            <span class="film-card__tag" aria-hidden="true">Reel &middot; 3:37</span>
+          </span>
+          <span class="film-card__body">
+            <span>
+              <span class="film-card__title">Engagement highlights</span>
+              <span class="film-card__meta">Hosur &middot; June 2026</span>
+            </span>
+            <span class="film-card__cta">Watch on Instagram <span aria-hidden="true">&nearr;</span></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews (verbatim from the studio's public Google listing, emojis removed) -->
+  <section class="section reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="reviews__head reveal">
+        <h2 id="reviews-title">4.9 on Google, <em>from 43 reviews</em></h2>
+        <a class="link" href="https://maps.app.goo.gl/H2Lb7gcmgQ5UPoPq8" target="_blank" rel="noopener">Read them on Google <span aria-hidden="true">&nearr;</span></a>
+      </div>
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <blockquote>&ldquo;We took our photos only after 7 PM yesterday, but they got the frame edited and completely ready within just an hour! Super quick service, beautiful work, and very friendly people. Highly recommended for wedding photography and videography!&rdquo;</blockquote>
+          <figcaption><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Google review &middot; September 2026</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>&ldquo;The quality of the work is excellent, with great attention to detail and a professional finish. The pricing is also reasonable for the quality provided.&rdquo;</blockquote>
+          <figcaption><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Google review &middot; September 2026</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>&ldquo;My baby pic came really good. We are very happy and satisfied. Photo frame also came really superb. They were very kind and polite and welcomed us with happy faces.&rdquo;</blockquote>
+          <figcaption><span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Google review &middot; August 2026</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services-panel" id="services" aria-labelledby="services-title">
+    <div class="services-panel__frame">
+      <div class="wrap">
+        <header class="services-panel__head reveal">
+          <span class="label label--center">Services</span>
+          <h2 id="services-title">What we <em>shoot</em></h2>
+          <span class="ornament" aria-hidden="true"></span>
+          <p>Every booking is quoted to the day, so you only pay for what you need. Tell us the date and the plan and we'll send you a package.</p>
+        </header>
+        <ul class="svc-list" role="list">
+          <li class="svc is-active">
+            <figure class="svc__img"><img src="assets/img/p21-m.webp" srcset="assets/img/p21-s.webp 480w, assets/img/p21-m.webp 800w, assets/img/p21-l.webp 1350w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:52% 22%" width="800" height="1000" alt="Newly married couple in garlands at a temple door" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="true">Weddings</button></h3>
+              <div class="svc__body">
+                <p>Muhurtham to reception, photographs and film together. Hindu, Muslim and Christian ceremonies, traditional and modern.</p>
+                <a class="svc__link" href="contact.html?type=Wedding">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="svc">
+            <figure class="svc__img"><img src="assets/img/p26-m.webp" srcset="assets/img/p26-s.webp 480w, assets/img/p26-m.webp 800w, assets/img/p26-l.webp 1040w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:64% 13%" width="800" height="831" alt="Couple in yellow under fairy lights" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="false">Engagement &amp; pre-wedding</button></h3>
+              <div class="svc__body">
+                <p>Ring ceremonies and couple shoots at the beach, a heritage home or anywhere you love. Cinematic highlight films available.</p>
+                <a class="svc__link" href="contact.html?type=Engagement">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="svc">
+            <figure class="svc__img"><img src="assets/img/p29-m.webp" srcset="assets/img/p29-s.webp 480w, assets/img/p29-m.webp 800w, assets/img/p29-l.webp 1040w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:49% 5%" width="800" height="831" alt="Bride in temple jewellery looking down" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="false">Bridal portraits</button></h3>
+              <div class="svc__body">
+                <p>A short, unhurried session with the bride before the day. Made for the jewellery, the saree and the makeup.</p>
+                <a class="svc__link" href="contact.html?type=Bridal">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="svc">
+            <figure class="svc__img"><img src="assets/img/p56-m.webp" srcset="assets/img/p56-s.webp 480w, assets/img/p56-m.webp 800w, assets/img/p56-l.webp 1440w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:54% 15%" width="800" height="1010" alt="Little girl in a lilac dress holding a cookie at her birthday" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="false">Baby showers &amp; birthdays</button></h3>
+              <div class="svc__body">
+                <p>Seemantham, valaikappu, naming ceremonies and first birthdays. We're patient with toddlers and quick with candid moments.</p>
+                <a class="svc__link" href="contact.html?type=Baby">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="svc">
+            <figure class="svc__img"><img src="assets/img/p45-m.webp" srcset="assets/img/p45-s.webp 480w, assets/img/p45-m.webp 800w, assets/img/p45-l.webp 1440w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:45% 44%" width="800" height="439" alt="Bharatanatyam dancer on stage before a temple backdrop" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="false">School &amp; stage events</button></h3>
+              <div class="svc__body">
+                <p>Annual days and cultural programmes, like Rajtarangini 2023 for Hiranandani Upscale School, Chennai.</p>
+                <a class="svc__link" href="contact.html?type=School">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="svc">
+            <figure class="svc__img"><img src="assets/img/p36-m.webp" srcset="assets/img/p36-s.webp 480w, assets/img/p36-m.webp 800w, assets/img/p36-l.webp 1125w" sizes="(max-width: 760px) 78vw, 40vw" style="--f:47% 9%" width="800" height="1000" alt="Boy in a red hat and scarf grinning at the camera" loading="lazy" decoding="async"></figure>
+            <div class="svc__text">
+              <h3 class="svc__name"><button type="button" class="svc__btn" aria-expanded="false">Studio portraits &amp; frames</button></h3>
+              <div class="svc__body">
+                <p>Baby, family and portrait sessions at our Pallikaranai studio, plus prints, albums and custom frames, often ready the same day.</p>
+                <a class="svc__link" href="contact.html?type=Something">Enquire <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <p class="svc-hint" aria-hidden="true">Swipe to see more</p>
+        <p class="services__note">Gifts and keepsakes are also available through our sister brand <a href="https://www.instagram.com/shop.memore/" target="_blank" rel="noopener">Memore</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about__grid">
+        <div class="about__photos reveal">
+          <figure><img src="assets/img/p37-m.webp" srcset="assets/img/p37-s.webp 480w, assets/img/p37-m.webp 800w, assets/img/p37-l.webp 1440w" sizes="(max-width: 900px) 46vw, 24vw" style="--f:31% 23%" width="800" height="1010" alt="Bride laughing as water is poured over her during the bathing ritual" loading="lazy" decoding="async"></figure>
+          <figure><img src="assets/img/p62-m.webp" srcset="assets/img/p62-s.webp 480w, assets/img/p62-m.webp 800w, assets/img/p62-l.webp 1440w" sizes="(max-width: 900px) 46vw, 24vw" style="--f:55% 15%" width="800" height="450" alt="Father throwing his little girl up in the air by a window" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="about__copy reveal">
+          <span class="label">About the studio</span>
+          <h2 id="about-title">From the house of <em>The Triple Knots.</em></h2>
+          <p class="lead">We've been behind the lens since 2019, photographing weddings, baby showers and first birthdays for families across Chennai.</p>
+          <p>Studios by TTK grew out of The Triple Knots, and our studio is now in Pallikaranai. The same small team shoots the photographs and the film, so both tell the same story of your day.</p>
+          <p>We direct gently when it helps and step back when it doesn't. Most of what you'll love later happens in between.</p>
+          <ul class="about__list">
+            <li><span>Studio</span><span>Pallikaranai, Chennai</span></li>
+            <li><span>We travel to</span><span>All of Tamil Nadu, Puducherry &amp; Bengaluru</span></li>
+            <li><span>Camera</span><span>Sony Alpha</span></li>
+            <li><span>Languages</span><span>Tamil &amp; English</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <h2 id="process-title">Four simple <em>steps</em></h2>
+        </div>
+        <p>No long forms. Most couples book with us after one phone call.</p>
+      </div>
+      <ol class="steps reveal" style="list-style:none;margin:0;padding:0">
+        <li class="step"><span class="step__no">1</span><h3>Send your date</h3><p>WhatsApp, call or use the form. We'll tell you right away if we're free.</p></li>
+        <li class="step"><span class="step__no">2</span><h3>Plan it on a call</h3><p>We go through the functions, the venue and the people you can't miss.</p></li>
+        <li class="step"><span class="step__no">3</span><h3>The day itself</h3><p>We arrive early, learn the schedule and get out of your way.</p></li>
+        <li class="step"><span class="step__no">4</span><h3>Your photographs</h3><p>Edited photographs and your film, delivered online. We'll agree the timeline before you book.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Instagram -->
+  <section class="section" aria-labelledby="gram-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="gram-head reveal">
+        <h2 id="gram-title">More on Instagram</h2>
+        <a class="link" href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener">@studios_by_ttk <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="gram reveal">
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 1"><img src="assets/img/p28-m.webp" srcset="assets/img/p28-s.webp 480w, assets/img/p28-m.webp 800w, assets/img/p28-l.webp 1078w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:26% 10%" width="800" height="801" alt="Bride in profile against a dark background" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 2"><img src="assets/img/p40-m.webp" srcset="assets/img/p40-s.webp 480w, assets/img/p40-m.webp 800w, assets/img/p40-l.webp 1125w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:51% 18%" width="800" height="1000" alt="Boy holding a present, friends around him" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 3"><img src="assets/img/p70-m.webp" srcset="assets/img/p70-s.webp 480w, assets/img/p70-m.webp 800w, assets/img/p70-l.webp 1440w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:55% 14%" width="800" height="1010" alt="Boy in a maroon suit at his birthday party" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 4"><img src="assets/img/p76-m.webp" srcset="assets/img/p76-s.webp 480w, assets/img/p76-m.webp 800w, assets/img/p76-l.webp 1440w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:48% 20%" width="800" height="1010" alt="Toddler in lilac laughing at her party" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 5"><img src="assets/img/p59-m.webp" srcset="assets/img/p59-s.webp 480w, assets/img/p59-m.webp 800w, assets/img/p59-l.webp 1440w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:44% 17%" width="800" height="1010" alt="Little girl in a lilac gown seated in a cane chair" loading="lazy" decoding="async"></a>
+        <a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener" aria-label="Studios by TTK on Instagram, photo 6"><img src="assets/img/p00-m.webp" srcset="assets/img/p00-s.webp 480w, assets/img/p00-m.webp 800w, assets/img/p00-l.webp 1350w" sizes="(max-width: 700px) 33vw, 16vw" style="--f:31% 32%" width="800" height="1000" alt="Groom pointing at the temple tower beside his bride" loading="lazy" decoding="async"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="cta__bg"><img src="assets/img/p34-m.webp" srcset="assets/img/p34-s.webp 480w, assets/img/p34-m.webp 800w, assets/img/p34-l.webp 1060w" sizes="100vw" style="--f:41% 3%" width="800" height="800" alt="Bride fixing her earring, gold temple jewellery" loading="lazy" decoding="async"></div>
+    <div class="wrap">
+      <span class="label">Dates fill up fast in wedding season</span>
+      <h2 id="cta-title">Tell us your date. We'll tell you if we're <em>free.</em></h2>
+      <div class="cta__actions">
+        <a class="btn btn--light" href="contact.html">Check your date</a>
+        <a class="link" href="https://wa.me/916385157602" target="_blank" rel="noopener">WhatsApp us <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="footer__logo" href="index.html"><img src="assets/logo.webp" width="472" height="200" alt="Studios by TTK" loading="lazy"></a>
+        <p>Wedding and family photography &amp; films from Chennai. From the house of The Triple Knots.</p>
+      </div>
+      <div>
+        <p class="footer__h">Visit</p>
+        <address>
+          6/3, V.G.P Shanti Nagar,<br>Pallikaranai,<br>Chennai 600100<br>
+          <a href="https://maps.app.goo.gl/H2Lb7gcmgQ5UPoPq8" target="_blank" rel="noopener">Open in Google Maps</a>
+        </address>
+      </div>
+      <div>
+        <p class="footer__h">Talk to us</p>
+        <ul>
+          <li><a href="tel:+916385157602">+91 63851 57602</a></li>
+          <li><a href="tel:+916385042602">+91 63850 42602</a></li>
+          <li><a href="https://wa.me/916385157602" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__h">Follow</p>
+        <ul>
+          <li><a href="https://www.instagram.com/studios_by_ttk/" target="_blank" rel="noopener">@studios_by_ttk</a></li>
+          <li><a href="https://www.instagram.com/thetripleknots_photography/" target="_blank" rel="noopener">@thetripleknots_photography</a></li>
+          <li><a href="https://www.instagram.com/shop.memore/" target="_blank" rel="noopener">@shop.memore</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>&copy; <span id="year">2026</span> Studios by TTK. All photographs are our own work.</span>
+      <span>Shot on Sony</span>
+    </div>
+  </div>
+</footer>
+<nav class="book-bar" aria-label="Quick booking">
+  <a class="btn" href="contact.html">Check your date</a>
+  <a class="btn btn--ghost" href="https://wa.me/916385157602" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <div class="lightbox__bar"><span class="lightbox__count"></span>
+    <button class="lightbox__close" type="button" aria-label="Close photo viewer"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </div>
+  <div class="lightbox__stage"><img alt=""></div>
+  <button class="lightbox__prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="lightbox__next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+  <div class="lightbox__caption"></div>
+</div>
+
+
+</body>
+</html>

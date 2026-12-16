@@ -1,0 +1,8 @@
+# internal / local only
+ux-review/
+.playwright-mcp/
+.claude/
+.idea/
+.codesight/
+__pycache__/
+.DS_Store
